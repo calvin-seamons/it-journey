@@ -97,7 +97,7 @@ graph LR
 
 ### Chapter 1 — Classifying Agent Failures
 
-Not all failures are equal. Before building retry logic, classify what can and cannot be retried:
+Not all failures are equal. Before you build retry logic, sort what you can retry from what you can't:
 
 | Failure Type | Example | Retryable? | Strategy |
 |---|---|---|---|
@@ -197,7 +197,7 @@ jobs:
 
 ### Chapter 3 — Designing the Escalation Ladder
 
-An escalation ladder defines what happens at each failure level:
+An escalation ladder spells out what happens at each failure level, so you're never guessing mid-incident:
 
 ```text
 Level 1 — Retryable error:      Retry with backoff (up to max_retries)
@@ -238,7 +238,7 @@ Level 4 — Timeout:              Hard stop + comment + disable agent label
 
 ### Chapter 4 — Testing Failure Scenarios
 
-> **Exercise 7.3:** Create a test that deliberately causes each failure type and verify the escalation path.
+> **Exercise 7.3:** Break it on purpose — write a test that triggers each failure type, then check that your escalation path fires.
 
 ```bash
 #!/usr/bin/env bash
@@ -266,7 +266,7 @@ echo "=== All failure scenarios validated ==="
 
 ### Chapter 5 — Agent Error Reporting Format
 
-Every failed agent run should produce a machine-readable error report:
+Every failed agent run should leave you a machine-readable error report:
 
 ```json
 {
@@ -287,7 +287,7 @@ Every failed agent run should produce a machine-readable error report:
 
 ## ✅ Quest Validation
 
-Run this self-contained check (no external script needed) from your sandbox repo root:
+Ready to test your shield? Run this self-contained check from your sandbox repo root — you don't need any external script:
 
 ```bash
 WF=.github/workflows/agent-with-retries.yml

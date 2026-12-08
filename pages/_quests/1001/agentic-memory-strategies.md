@@ -96,7 +96,7 @@ graph LR
 
 ### Chapter 1 — The Three Memory Tiers
 
-Agents working on GitHub have access to three natural memory tiers:
+Your agents on GitHub get three natural memory tiers to work with:
 
 | Tier | Lifespan | GitHub Mechanism | Use Case |
 |---|---|---|---|
@@ -108,7 +108,7 @@ Agents working on GitHub have access to three natural memory tiers:
 
 ### Chapter 2 — Ephemeral Memory: Using the Context Window Well
 
-Ephemeral memory is the LLM's context window — what it's "thinking about" right now. For Copilot coding agents, this is populated by the files it reads, the issue text, and the `copilot-instructions.md`.
+Ephemeral memory is the LLM's context window — what it's "thinking about" right now. For Copilot coding agents, it's filled by the files the agent reads, the issue text, and your `copilot-instructions.md`.
 
 **Maximise ephemeral memory quality:**
 
@@ -212,7 +212,7 @@ jobs:
 
 ### Chapter 4 — Persistent Memory with Repository Files
 
-Persistent memory is stored in repository files — it persists indefinitely and can be read by any agent working in the repo.
+Persistent memory lives in your repository files. It sticks around indefinitely, and any agent working in the repo can read it.
 
 > **Exercise 8.2:** Create the persistent memory structure for your sandbox.
 

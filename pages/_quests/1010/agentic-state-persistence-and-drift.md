@@ -96,7 +96,7 @@ graph LR
 
 ### Chapter 1 — Recognising Context Drift
 
-Context drift occurs when an agent's understanding of its task shifts as its context window fills with intermediate results, tool outputs, and accumulated messages.
+Context drift happens when an agent's grip on its task slips as its context window fills with intermediate results, tool outputs, and piled-up messages. It rarely shows in a single step, so you'll want to watch for the signals.
 
 **Drift signals to watch for:**
 

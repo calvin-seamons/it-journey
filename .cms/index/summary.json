@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-07T22:19:02.964400+00:00",
+  "generated_at": "2026-12-08T22:18:50.597965+00:00",
   "total_files": 442,
   "scored_files": 442,
   "actionable_files": 396,
   "avg_health": 94.3,
-  "avg_health_actionable": 93.7,
+  "avg_health_actionable": 93.6,
   "total_mechanical_issues": 0,
-  "total_substantive_issues": 17,
+  "total_substantive_issues": 13,
   "total_errors": 0,
   "read_only_files": 0,
   "by_collection": {
@@ -38,14 +38,14 @@
       "count": 258,
       "scored": 258,
       "mechanical": 0,
-      "substantive": 7,
+      "substantive": 3,
       "errors": 0,
       "avg_health": 94.3
     }
   },
   "freshness_distribution": {
-    "fresh": 54,
-    "aging": 250,
+    "fresh": 53,
+    "aging": 251,
     "stale": 80,
     "critical": 57,
     "unknown": 1

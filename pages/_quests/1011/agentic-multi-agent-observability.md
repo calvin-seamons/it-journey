@@ -93,7 +93,7 @@ graph LR
 
 ### Chapter 1 — Correlation IDs: The Thread Through the Maze
 
-Every multi-agent operation needs a single identifier that travels through every agent:
+Every multi-agent operation needs a single identifier that travels through every agent — you'll call it the correlation ID:
 
 {% raw %}
 ```yaml
@@ -140,19 +140,13 @@ jobs:
 ```
 {% endraw %}
 
-> **`traced_subtask.py` is a thin CLI wrapper around `trace_writer.py`.**
-> The workflow above calls `work/gh-600/scripts/traced_subtask.py`, which is not a
-> separate tool — it runs your sub-task and emits trace entries using the
-> `trace_writer.py` module defined in Chapter 2. Its full code is given at the end of
-> Chapter 2 so the workflow's `run:` step produces the exact `--output` file that the
-> `upload-artifact` step then uploads. Both scripts must exist under
-> `work/gh-600/scripts/` before the workflow runs.
+> **`traced_subtask.py` is a thin CLI wrapper around `trace_writer.py`.** The workflow above calls `work/gh-600/scripts/traced_subtask.py`, but it isn't a separate tool — it runs your sub-task and emits trace entries using the `trace_writer.py` module you'll build in Chapter 2. You'll find its full code at the end of Chapter 2, so the workflow's `run:` step produces the exact `--output` file that the `upload-artifact` step then uploads. Put both scripts under `work/gh-600/scripts/` before you run the workflow.
 
 ---
 
 ### Chapter 2 — Structured Trace Entry Format
 
-Every agent action should emit a structured trace entry:
+Each of your agents should emit a structured trace entry for every action it takes:
 
 ```python
 # work/gh-600/scripts/trace_writer.py
